@@ -1,0 +1,239 @@
+@media (max-width: 1200px) {
+    .navbar, .hero {
+        padding: 20px 40px;
+    }
+    
+    .search-box {
+        max-width: 950px;
+    }
+}
+
+/* --- Tablet Styles --- */
+@media (max-width: 992px) {
+    .navbar nav {
+        display: none; /* Hide nav links */
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-bottom: 40px;
+    }
+
+    .hero-text {
+        max-width: 100%;
+        margin-bottom: 40px;
+    }
+    
+    .hero h1 {
+        font-size: 3rem;
+    }
+    
+    .hero h1 span::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .store-buttons {
+        justify-content: center;
+    }
+
+    .hero-img {
+        width: 100%;
+        max-width: 600px;
+    }
+    
+    .hero::after {
+        display: none; /* Hide shape */
+    }
+
+    .search-box {
+        flex-wrap: wrap;
+        padding: 20px;
+        max-width: 90%;
+        margin: -50px auto 40px;
+    }
+
+    .search-item {
+        flex-basis: calc(50% - 10px);
+    }
+    
+    .search-btn {
+        flex-basis: 100%;
+        margin-top: 10px;
+        padding: 12px;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 40px;
+    }
+
+    .steps-grid {
+        gap: 20px;
+        margin-bottom: 60px;
+    }
+    
+    .content-wrapper {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+    
+    .image-area {
+        flex: none;
+        max-width: 100%;
+        width: 100%;
+        height: 350px;
+        margin-bottom: 40px;
+    }
+
+    .image-area::before {
+        clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 0% 100%);
+        top: 0;
+        left: 0;
+    }
+    
+    .car-image {
+        right: 50%;
+        transform: translateX(50%);
+        max-width: 90%;
+        bottom: 0;
+    }
+    
+    .features-area {
+        flex: none;
+        padding-left: 0;
+        max-width: 100%;
+    }
+
+    .features-area .tag-label {
+        margin: 0 auto 15px;
+        display: block;
+        width: fit-content;
+    }
+    
+    .rental-deals-section .title {
+        font-size: 1.8rem;
+    }
+    
+    .cards {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    }
+    
+    .testimonials .title {
+        font-size: 1.8rem;
+    }
+    
+    .testimonials-container {
+        grid-template-columns: 1fr; /* Single column */
+    }
+    
+    .app-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 0 40px;
+    }
+    
+    .download-content {
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    .mobile-mockup-area {
+        justify-content: center;
+    }
+
+    .footer-container {
+        justify-content: space-around;
+        padding: 0 40px 40px;
+    }
+}
+
+/* --- Small Mobile Styles --- */
+@media (max-width: 576px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .auth-btns {
+        display: none;
+    }
+    
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .search-box {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .search-item {
+        flex-basis: 100%;
+    }
+    
+    .search-btn {
+        width: 100%;
+    }
+
+    .steps-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .brand-logos {
+        flex-wrap: wrap;
+        gap: 20px 15px;
+    }
+    
+    .logo-text {
+        font-size: 1rem;
+        flex-basis: 40%;
+    }
+    
+    .image-area {
+        height: 250px;
+    }
+    
+    .car-image {
+        right: 0;
+        transform: none;
+        max-width: 100%;
+    }
+    
+    .features-area .section-heading {
+        font-size: 1.6rem;
+    }
+    
+    .feature-list {
+        grid-template-columns: 1fr; /* Single column */
+    }
+
+    .cards {
+        grid-template-columns: 1fr; /* Single column */
+    }
+    
+    .download-heading {
+        font-size: 2rem;
+    }
+    
+    .store-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-links-group {
+        min-width: 100%;
+        margin-bottom: 20px;
+    }
+    
+    .contact-item {
+        justify-content: center;
+    }
+}
